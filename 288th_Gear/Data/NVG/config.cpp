@@ -2306,8 +2306,8 @@ class cfgWeapons
 		thermalMode[] = {1};
 	};
 
-	class MA_ODST_CustomNVG_17;
-	class 288th_Glitch_NVG: MA_ODST_CustomNVG_17
+	class MA_ODST_CustomNVG_36;
+	class 288th_Glitch_NVG: MA_ODST_CustomNVG_36
 	{
 		scope = 2;
 		scopeArsenal = 2;

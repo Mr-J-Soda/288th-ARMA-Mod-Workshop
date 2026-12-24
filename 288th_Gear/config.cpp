@@ -2436,14 +2436,14 @@ class cfgWeapons
 			{
 				class Face
 				{
-					armor = 45;
+					armor = 80;
 					hitpointName = "HitFace";
 					passThrough = 0.1;
 					explosionShielding = 0.1;
 				};
 				class Head
 				{
-					armor = 45;
+					armor = 80;
 					hitPointName = "HitHead";
 					passThrough = 0.1;
 					explosionShielding = 0.1;
@@ -5055,49 +5055,49 @@ class cfgWeapons
 				class Neck
 				{
 					hitpointName = "HitNeck";
-					armor = 45;
+					armor = 80;
 					passThrough = 0.1;
 				};
 				class Arms
 				{
 					hitpointName = "HitArms";
-					armor = 45;
+					armor = 80;
 					passThrough = 0.1;
 				};
 				class Chest
 				{
 					hitpointName = "HitChest";
-					armor = 45;
+					armor = 80;
 					passThrough = 0.1;
 				};
 				class Diaphragm
 				{
 					hitpointName = "HitDiaphragm";
-					armor = 45;
+					armor = 80;
 					passThrough = 0.1;
 				};
 				class Abdomen
 				{
 					hitpointName = "HitAbdomen";
-					armor = 45;
+					armor = 80;
 					passThrough = 0.1;
 				};
 				class Pelvis
 				{
 					hitpointName = "HitPelvis";
-					armor = 45;
+					armor = 80;
 					passThrough = 0.1;
 				};
 				class Body
 				{
 					hitpointName = "HitBody";
-					armor = 45;
+					armor = 80;
 					passThrough = 0.1;
 				};
 				class Legs
 				{
 					hitpointName = "HitLegs";
-					armor = 45;
+					armor = 80;
 					passThrough = 0.1;
 				};
 			};

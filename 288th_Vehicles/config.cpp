@@ -3133,7 +3133,7 @@ class cfgVehicles
 			class MainTurret: MainTurret 
 			{
 				weapons[] = { "288th_M318_20mm_Autocannon_Small","288th_M50_V","SmokeLauncher" };
-				magazines[] = { "288th_75Rnd_15x50_Box","288th_75Rnd_15x50_Box","288th_75Rnd_15x50_Box","288th_75Rnd_15x50_Box","288th_350Rnd_20mm_HE","288th_350Rnd_20mm_HE","SmokeLauncherMag","SmokeLauncherMag","SmokeLauncherMag","SmokeLauncherMag" };
+				magazines[] = { "288th_150Rnd_15x50_APT","288th_150Rnd_15x50_APT","288th_150Rnd_15x50_APT","288th_150Rnd_15x50_APT","288th_350Rnd_20mm_HE","288th_350Rnd_20mm_HE","SmokeLauncherMag","SmokeLauncherMag","SmokeLauncherMag","SmokeLauncherMag" };
 			};
 		};
 	};

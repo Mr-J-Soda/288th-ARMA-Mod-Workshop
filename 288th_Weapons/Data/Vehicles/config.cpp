@@ -332,7 +332,8 @@ class cfgWeapons
 	{
 		displayName = "M50X HMG";
 		descriptionShort = "HMG";
-		magazines[] = { "288th_75Rnd_15x50_Box" };
+		magazineWell[] = { 288th_M50 };
+		magazines[] = { "288th_75Rnd_15x50" };
 		tracersEvery = 1;
 		lastRoundsTracer = 75;
 		canShootInWater = 1;
